@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CBSE Class 10 Maths — Board Topper's Answer Sheet (Q1 to Q22)</title>
+  <style>
+    /* =========================================================
+       BASE & PRINT-FIRST MONOCHROME A4 STYLING (HP LaserJet Ready)
+       ========================================================= */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, Georgia, serif;
+      background-color: #e5e5e5;
+      color: #000000;
+      line-height: 1.5;
+      font-size: 13.5px;
+      padding-bottom: 40px;
+    }
+
+    /* Screen-only toolbar */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: #111111;
+      color: #ffffff;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      border-bottom: 2px solid #000;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+
+    .toolbar-info h1 {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .toolbar-info p {
+      font-size: 12px;
+      color: #dddddd;
+      margin-top: 2px;
+    }
+
+    .print-btn {
+      background-color: #ffffff;
+      color: #000000;
+      border: 2px solid #ffffff;
+      padding: 8px 18px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background 0.15s ease;
+    }
+
+    .print-btn:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* A4 Sheet Container for Screen Preview */
+    .sheet-container {
+      width: 100%;
+      max-width: 210mm;
+      margin: 18px auto;
+      background-color: #ffffff;
+      padding: 12mm;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.18);
+      border: 1px solid #000000;
+    }
+
+    /* Topper Booklet Header */
+    .booklet-header {
+      border: 2px solid #000000;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .booklet-header h2 {
+      font-size: 18px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    .booklet-header .meta-row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      border-top: 1px solid #000;
+      padding-top: 6px;
+      margin-top: 6px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    /* Question Answer Block (CBSE Topper Margin Layout) */
+    .q-block {
+      display: flex;
+      border-top: 1.5px solid #000000;
+      border-bottom: 1px solid #000000;
+      border-left: 1.5px solid #000000;
+      border-right: 1.5px solid #000000;
+      margin-bottom: 14px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+      background: #ffffff;
+    }
+
+    /* Left-hand board booklet margin column */
+    .q-margin {
+      width: 68px;
+      min-width: 68px;
+      border-right: 1.5px solid #000000;
+      padding: 8px 4px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 13px;
+      background-color: #f4f4f4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .q-margin .ans-badge {
+      border: 1.5px solid #000000;
+      padding: 3px 6px;
+      background: #ffffff;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .q-content {
+      flex: 1;
+      padding: 9px 12px 10px 12px;
+      overflow-x: auto;
+    }
+
+    .q-title {
+      font-weight: bold;
+      font-size: 13.5px;
+      border-bottom: 1px dashed #000;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+    }
+
+    .q-body-flex {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    .q-steps {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .q-diagram {
+      flex: 0 0 auto;
+      text-align: center;
+      border: 1px solid #000;
+      padding: 5px;
+      background: #fff;
+    }
+
+    .q-diagram figcaption {
+      font-size: 11px;
+      font-weight: bold;
+      margin-top: 3px;
+    }
+
+    /* Labeled Topper Sections */
+    .label {
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .step {
+      margin: 4px 0;
+    }
+
+    .formula-box {
+      display: inline-block;
+      border: 1px solid #000;
+      padding: 3px 8px;
+      margin: 3px 0;
+      background: #f9f9f9;
+      font-weight: bold;
+    }
+
+    /* Double-bordered Final Answer Box */
+    .final-answer {
+      margin-top: 7px;
+      display: inline-block;
+      border: 3px double #000000;
+      padding: 3px 12px;
+      font-weight: bold;
+      font-size: 13.5px;
+      background-color: #ffffff;
+    }
+
+    /* Crisp HTML Math Formatting (Zero raw LaTeX) */
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 2px;
+      line-height: 1.1;
+      font-size: 0.94em;
+    }
+
+    .frac .num {
+      border-bottom: 1px solid #000000;
+      padding: 0 3px 1px 3px;
+      text-align: center;
+    }
+
+    .frac .den {
+      padding: 1px 3px 0 3px;
+      text-align: center;
+    }
+
+    .sqrt {
+      white-space: nowrap;
+    }
+
+    .sqrt-body {
+      border-top: 1px solid #000000;
+      padding: 0 2px;
+    }
+
+    .note {
+      font-size: 11.5px;
+      font-style: italic;
+      margin-top: 3px;
+    }
+
+    /* Statistics & Graph Tables */
+    table.stat-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 6px 0;
+      font-size: 12.5px;
+    }
+
+    table.stat-table th,
+    table.stat-table td {
+      border: 1px solid #000000;
+      padding: 4px 6px;
+      text-align: center;
+    }
+
+    table.stat-table th {
+      background-color: #f4f4f4;
+      font-weight: bold;
+    }
+
+    table.stat-table tr.highlight-row td {
+      font-weight: bold;
+      background-color: #f4f4f4;
+    }
+
+    table.stat-table tr.total-row td {
+      font-weight: bold;
+      border-top: 1.5px solid #000;
+    }
+
+    .eq-row {
+      margin: 4px 0;
+      padding-left: 8px;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 700px) {
+      .sheet-container {
+        margin: 8px;
+        padding: 10px;
+      }
+      .q-body-flex {
+        flex-direction: column;
+      }
+      .q-diagram {
+        align-self: center;
+      }
+      .q-margin {
+        width: 52px;
+        min-width: 52px;
+      }
+    }
+
+    /* =========================================================
+       PRINT STYLES — A4, Pure B&W, Zero Awkward Page Splits
+       ========================================================= */
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+
+    @media print {
+      body {
+        background-color: #ffffff;
+        padding: 0;
+        font-size: 12.5px;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .sheet-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+      }
+
+      .q-block {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin-bottom: 11px;
+      }
+
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Screen-Only Toolbar -->
+  <div class="toolbar">
+    <div class="toolbar-info">
+      <h1>CBSE Class 10 Mathematics Answer Sheet (Q1–Q22)</h1>
+    </div>
+    <button class="print-btn" onclick="window.print()">Print / Save as PDF (Ctrl + P)</button>
+  </div>
+
+  <!-- Printable A4 Booklet -->
+  <div class="sheet-container">
+
+    <!-- Booklet Header -->
+    <div class="booklet-header">
+      <h2>CBSE Class X — Mathematics </h2>
+      <div><strong>Answer Booklet — Step-by-Step Solutions (Q.1 to Q.22)</strong></div>
+      <div class="meta-row">
+        <span>Subject Code: 041 / 241</span>
+        <span>Format: Board Exam Presentation</span>
+        <span>Total Questions: 22</span>
+      </div>
+    </div>
+
+    <!-- ==================== Q1 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 1</span></div>
+      <div class="q-content">
+        <div class="q-title">Statistics (Median) — Find missing frequencies <em>x</em> and <em>y</em> if Median = 53 and &Sigma;<em>f<sub>i</sub></em> = 30.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Given:</span> Median = 53, Total Frequency (<em>N</em> = &Sigma;<em>f<sub>i</sub></em>) = 30.</div>
+          <table class="stat-table">
+            <thead>
+              <tr>
+                <th>Class Interval</th>
+                <th>Frequency (<em>f<sub>i</sub></em>)</th>
+                <th>Cumulative Frequency (<em>cf</em>)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>40 – 45</td><td>2</td><td>2</td></tr>
+              <tr><td>45 – 50</td><td>10</td><td>12 &nbsp;(<em>cf</em>)</td></tr>
+              <tr class="highlight-row"><td>50 – 55 &nbsp;(Median Class)</td><td><em>x</em> &nbsp;(<em>f</em>)</td><td>12 + <em>x</em></td></tr>
+              <tr><td>55 – 60</td><td>3</td><td>15 + <em>x</em></td></tr>
+              <tr><td>60 – 65</td><td>5</td><td>20 + <em>x</em></td></tr>
+              <tr><td>65 – 70</td><td><em>y</em></td><td>20 + <em>x</em> + <em>y</em></td></tr>
+              <tr><td>70 – 75</td><td>2</td><td>22 + <em>x</em> + <em>y</em></td></tr>
+              <tr class="total-row"><td>Total</td><td>&Sigma;<em>f<sub>i</sub></em> = 30</td><td>—</td></tr>
+            </tbody>
+          </table>
+          <div class="step"><span class="label">Calculation:</span></div>
+          <div class="eq-row"><strong>Step 1:</strong> Total frequency = 30 &rArr; 22 + <em>x</em> + <em>y</em> = 30 &rArr; <strong><em>x</em> + <em>y</em> = 8</strong> &nbsp;&nbsp;&hellip; (i)</div>
+          <div class="eq-row">Since Median = 53 lies in the class <strong>50 – 55</strong>, this is the <strong>Median Class</strong>.</div>
+          <div class="eq-row">Here: <em>l</em> = 50, &nbsp; <em>h</em> = 5, &nbsp; <em>N</em>/2 = 30/2 = 15, &nbsp; <em>cf</em> = 12, &nbsp; <em>f</em> = <em>x</em>.</div>
+          <div class="eq-row"><span class="formula-box">Median = <em>l</em> + [ <span class="frac"><span class="num"><em>N</em>/2 &minus; <em>cf</em></span><span class="den"><em>f</em></span></span> ] &times; <em>h</em></span></div>
+          <div class="eq-row"><strong>Step 2:</strong> 53 = 50 + [ <span class="frac"><span class="num">15 &minus; 12</span><span class="den"><em>x</em></span></span> ] &times; 5 &rArr; 53 &minus; 50 = <span class="frac"><span class="num">15</span><span class="den"><em>x</em></span></span> &rArr; 3 = <span class="frac"><span class="num">15</span><span class="den"><em>x</em></span></span> &rArr; <strong><em>x</em> = 5</strong></div>
+          <div class="eq-row"><strong>Step 3:</strong> Put <em>x</em> = 5 in equation (i): &nbsp; 5 + <em>y</em> = 8 &rArr; <strong><em>y</em> = 3</strong></div>
+          <div class="final-answer">&there4; <em>x</em> = 5 and <em>y</em> = 3</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q2 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 2</span></div>
+      <div class="q-content">
+        <div class="q-title">Statistics (Mean) — Find missing frequency <em>x</em> if Mean = 53.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Given:</span> Mean (<em>x&#772;</em>) = 53. Using Direct Method:</div>
+          <table class="stat-table">
+            <thead>
+              <tr>
+                <th>Class Interval</th>
+                <th>Frequency (<em>f<sub>i</sub></em>)</th>
+                <th>Class Mark (<em>x<sub>i</sub></em>)</th>
+                <th><em>f<sub>i</sub>x<sub>i</sub></em></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>0 – 20</td><td>12</td><td>10</td><td>120</td></tr>
+              <tr><td>20 – 40</td><td>15</td><td>30</td><td>450</td></tr>
+              <tr><td>40 – 60</td><td><em>x</em></td><td>50</td><td>50<em>x</em></td></tr>
+              <tr><td>60 – 80</td><td>28</td><td>70</td><td>1960</td></tr>
+              <tr><td>80 – 100</td><td>13</td><td>90</td><td>1170</td></tr>
+              <tr class="total-row"><td>Total</td><td>&Sigma;<em>f<sub>i</sub></em> = 68 + <em>x</em></td><td>—</td><td>&Sigma;<em>f<sub>i</sub>x<sub>i</sub></em> = 3700 + 50<em>x</em></td></tr>
+            </tbody>
+          </table>
+          <div class="step"><span class="label">Formula Used:</span> <span class="formula-box">Mean = <span class="frac"><span class="num">&Sigma;<em>f<sub>i</sub>x<sub>i</sub></em></span><span class="den">&Sigma;<em>f<sub>i</sub></em></span></span></span></div>
+          <div class="eq-row">53 = <span class="frac"><span class="num">3700 + 50<em>x</em></span><span class="den">68 + <em>x</em></span></span> &rArr; 53(68 + <em>x</em>) = 3700 + 50<em>x</em></div>
+          <div class="eq-row">3604 + 53<em>x</em> = 3700 + 50<em>x</em> &rArr; 53<em>x</em> &minus; 50<em>x</em> = 3700 &minus; 3604</div>
+          <div class="eq-row">3<em>x</em> = 96 &rArr; <em>x</em> = <span class="frac"><span class="num">96</span><span class="den">3</span></span> = 32</div>
+          <div class="final-answer">&there4; <em>x</em> = 32</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q3 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 3</span></div>
+      <div class="q-content">
+        <div class="q-title">Trigonometric Identity — Prove that: <span class="frac"><span class="num">tan&theta;</span><span class="den">1 &minus; cot&theta;</span></span> + <span class="frac"><span class="num">cot&theta;</span><span class="den">1 &minus; tan&theta;</span></span> = 1 + sec&theta; cosec&theta;</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Proof:</span> Taking L.H.S. and converting into sin&theta; and cos&theta;:</div>
+          <div class="eq-row">L.H.S. = <span class="frac"><span class="num"><span class="frac"><span class="num">sin&theta;</span><span class="den">cos&theta;</span></span></span><span class="den">1 &minus; <span class="frac"><span class="num">cos&theta;</span><span class="den">sin&theta;</span></span></span></span> + <span class="frac"><span class="num"><span class="frac"><span class="num">cos&theta;</span><span class="den">sin&theta;</span></span></span><span class="den">1 &minus; <span class="frac"><span class="num">sin&theta;</span><span class="den">cos&theta;</span></span></span></span> = <span class="frac"><span class="num">sin<sup>2</sup>&theta;</span><span class="den">cos&theta;(sin&theta; &minus; cos&theta;)</span></span> + <span class="frac"><span class="num">cos<sup>2</sup>&theta;</span><span class="den">sin&theta;(cos&theta; &minus; sin&theta;)</span></span></div>
+          <div class="eq-row">Taking (sin&theta; &minus; cos&theta;) common by changing sign in second denominator:</div>
+          <div class="eq-row">= <span class="frac"><span class="num">1</span><span class="den">sin&theta; &minus; cos&theta;</span></span> &times; [ <span class="frac"><span class="num">sin<sup>2</sup>&theta;</span><span class="den">cos&theta;</span></span> &minus; <span class="frac"><span class="num">cos<sup>2</sup>&theta;</span><span class="den">sin&theta;</span></span> ] = <span class="frac"><span class="num">sin<sup>3</sup>&theta; &minus; cos<sup>3</sup>&theta;</span><span class="den">sin&theta;cos&theta;(sin&theta; &minus; cos&theta;)</span></span></div>
+          <div class="eq-row">Using identity <em>a</em><sup>3</sup> &minus; <em>b</em><sup>3</sup> = (<em>a</em> &minus; <em>b</em>)(<em>a</em><sup>2</sup> + <em>b</em><sup>2</sup> + <em>ab</em>):</div>
+          <div class="eq-row">= <span class="frac"><span class="num">(sin&theta; &minus; cos&theta;)(sin<sup>2</sup>&theta; + cos<sup>2</sup>&theta; + sin&theta;cos&theta;)</span><span class="den">sin&theta;cos&theta;(sin&theta; &minus; cos&theta;)</span></span></div>
+          <div class="eq-row">Cancelling (sin&theta; &minus; cos&theta;) and putting sin<sup>2</sup>&theta; + cos<sup>2</sup>&theta; = 1:</div>
+          <div class="eq-row">= <span class="frac"><span class="num">1 + sin&theta;cos&theta;</span><span class="den">sin&theta;cos&theta;</span></span> = <span class="frac"><span class="num">1</span><span class="den">sin&theta;cos&theta;</span></span> + <span class="frac"><span class="num">sin&theta;cos&theta;</span><span class="den">sin&theta;cos&theta;</span></span> = 1 + sec&theta; cosec&theta; = R.H.S.</div>
+          <div class="final-answer">&there4; L.H.S. = R.H.S. (Hence Proved)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q4 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 4</span></div>
+      <div class="q-content">
+        <div class="q-title">If tan(<em>A</em> + 2<em>B</em>) = &radic;3 and sin(2<em>A</em> + <em>B</em>) = <span class="frac"><span class="num">1</span><span class="den">&radic;2</span></span>, find <em>A</em> and <em>B</em>.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Given:</span> tan(<em>A</em> + 2<em>B</em>) = &radic;3 = tan 60&deg; &rArr; <strong><em>A</em> + 2<em>B</em> = 60&deg;</strong> &nbsp;&nbsp;&hellip; (i)</div>
+          <div class="eq-row">sin(2<em>A</em> + <em>B</em>) = <span class="frac"><span class="num">1</span><span class="den">&radic;2</span></span> = sin 45&deg; &rArr; <strong>2<em>A</em> + <em>B</em> = 45&deg;</strong> &nbsp;&nbsp;&hellip; (ii)</div>
+          <div class="step"><span class="label">Calculation:</span> Multiply eq. (i) by 2 and subtract eq. (ii):</div>
+          <div class="eq-row">(2<em>A</em> + 4<em>B</em>) &minus; (2<em>A</em> + <em>B</em>) = 120&deg; &minus; 45&deg; &rArr; 3<em>B</em> = 75&deg; &rArr; <strong><em>B</em> = 25&deg;</strong></div>
+          <div class="eq-row">Substitute <em>B</em> = 25&deg; in eq. (i): &nbsp; <em>A</em> + 2(25&deg;) = 60&deg; &rArr; <em>A</em> = 60&deg; &minus; 50&deg; = <strong>10&deg;</strong></div>
+          <div class="final-answer">&there4; &angle;A = 10&deg; and &angle;B = 25&deg;</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q5 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 5</span></div>
+      <div class="q-content">
+        <div class="q-title">The HCF of 85 and 238 is expressed in the form 85<em>m</em> &minus; 238. Find the value of <em>m</em>.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Prime Factorization:</span></div>
+          <div class="eq-row">85 = 5 &times; 17</div>
+          <div class="eq-row">238 = 2 &times; 7 &times; 17</div>
+          <div class="eq-row">&there4; <strong>HCF(85, 238) = 17</strong></div>
+          <div class="step"><span class="label">According to Question:</span></div>
+          <div class="eq-row">85<em>m</em> &minus; 238 = 17 &rArr; 85<em>m</em> = 17 + 238 &rArr; 85<em>m</em> = 255 &rArr; <em>m</em> = <span class="frac"><span class="num">255</span><span class="den">85</span></span> = 3</div>
+          <div class="final-answer">&there4; <em>m</em> = 3</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q6 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 6</span></div>
+      <div class="q-content">
+        <div class="q-title">Prove that <span class="sqrt">&radic;<span class="sqrt-body">5</span></span> is irrational, and also prove that 2 + 3<span class="sqrt">&radic;<span class="sqrt-body">5</span></span> is irrational.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Part (I): Proof that &radic;5 is irrational</span></div>
+          <div class="eq-row">Let us assume to the contrary that <span class="sqrt">&radic;<span class="sqrt-body">5</span></span> is rational. So, <span class="sqrt">&radic;<span class="sqrt-body">5</span></span> = <span class="frac"><span class="num"><em>a</em></span><span class="den"><em>b</em></span></span>, where <em>a</em>, <em>b</em> are co-prime integers and <em>b</em> &ne; 0.</div>
+          <div class="eq-row">Squaring both sides: 5 = <span class="frac"><span class="num"><em>a</em><sup>2</sup></span><span class="den"><em>b</em><sup>2</sup></span></span> &rArr; <strong>5<em>b</em><sup>2</sup> = <em>a</em><sup>2</sup></strong>. Thus, 5 divides <em>a</em><sup>2</sup> &rArr; 5 divides <em>a</em>.</div>
+          <div class="eq-row">Let <em>a</em> = 5<em>c</em> for some integer <em>c</em>. Then 5<em>b</em><sup>2</sup> = (5<em>c</em>)<sup>2</sup> = 25<em>c</em><sup>2</sup> &rArr; <strong><em>b</em><sup>2</sup> = 5<em>c</em><sup>2</sup></strong>. Thus, 5 divides <em>b</em><sup>2</sup> &rArr; 5 divides <em>b</em>.</div>
+          <div class="eq-row">Therefore, <em>a</em> and <em>b</em> have at least 5 as a common factor. This contradicts our assumption that <em>a</em> and <em>b</em> are co-prime. Hence, <strong>&radic;5 is irrational</strong>.</div>
+          <div class="step" style="margin-top:6px;"><span class="label">Part (II): Proof that 2 + 3&radic;5 is irrational</span></div>
+          <div class="eq-row">Assume 2 + 3<span class="sqrt">&radic;<span class="sqrt-body">5</span></span> is rational, so 2 + 3<span class="sqrt">&radic;<span class="sqrt-body">5</span></span> = <span class="frac"><span class="num"><em>p</em></span><span class="den"><em>q</em></span></span> (<em>p</em>, <em>q</em> are integers, <em>q</em> &ne; 0).</div>
+          <div class="eq-row">Rearranging: 3<span class="sqrt">&radic;<span class="sqrt-body">5</span></span> = <span class="frac"><span class="num"><em>p</em></span><span class="den"><em>q</em></span></span> &minus; 2 &rArr; <span class="sqrt">&radic;<span class="sqrt-body">5</span></span> = <span class="frac"><span class="num"><em>p</em> &minus; 2<em>q</em></span><span class="den">3<em>q</em></span></span>.</div>
+          <div class="eq-row">Since <em>p</em>, <em>q</em> are integers, R.H.S. is rational, which implies <span class="sqrt">&radic;<span class="sqrt-body">5</span></span> is rational. This contradicts the fact that <span class="sqrt">&radic;<span class="sqrt-body">5</span></span> is irrational.</div>
+          <div class="final-answer">&there4; Both &radic;5 and 2 + 3&radic;5 are irrational. (Hence Proved)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q7 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 7</span></div>
+      <div class="q-content">
+        <div class="q-title">If <em>f</em>(<em>x</em>) = 3<em>x</em><sup>2</sup> &minus; 4<em>x</em> + 6 has zeroes &alpha; and &beta;, find the value of <span class="frac"><span class="num">1</span><span class="den">&alpha;<sup>2</sup></span></span> + <span class="frac"><span class="num">1</span><span class="den">&beta;<sup>2</sup></span></span>.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Given:</span> Comparing with <em>ax</em><sup>2</sup> + <em>bx</em> + <em>c</em>: &nbsp; <em>a</em> = 3, &nbsp; <em>b</em> = &minus;4, &nbsp; <em>c</em> = 6.</div>
+          <div class="eq-row">Sum of zeroes (&alpha; + &beta;) = &minus;<span class="frac"><span class="num"><em>b</em></span><span class="den"><em>a</em></span></span> = &minus;<span class="frac"><span class="num">(&minus;4)</span><span class="den">3</span></span> = <strong><span class="frac"><span class="num">4</span><span class="den">3</span></span></strong> &nbsp;&nbsp;|&nbsp;&nbsp; Product of zeroes (&alpha;&beta;) = <span class="frac"><span class="num"><em>c</em></span><span class="den"><em>a</em></span></span> = <span class="frac"><span class="num">6</span><span class="den">3</span></span> = <strong>2</strong></div>
+          <div class="step"><span class="label">Calculation:</span></div>
+          <div class="eq-row"><span class="frac"><span class="num">1</span><span class="den">&alpha;<sup>2</sup></span></span> + <span class="frac"><span class="num">1</span><span class="den">&beta;<sup>2</sup></span></span> = <span class="frac"><span class="num">&alpha;<sup>2</sup> + &beta;<sup>2</sup></span><span class="den">(&alpha;&beta;)<sup>2</sup></span></span> = <span class="frac"><span class="num">(&alpha; + &beta;)<sup>2</sup> &minus; 2&alpha;&beta;</span><span class="den">(&alpha;&beta;)<sup>2</sup></span></span> = <span class="frac"><span class="num">(4/3)<sup>2</sup> &minus; 2(2)</span><span class="den">2<sup>2</sup></span></span> = <span class="frac"><span class="num">16/9 &minus; 4</span><span class="den">4</span></span> = <span class="frac"><span class="num">&minus;20/9</span><span class="den">4</span></span> = &minus;<span class="frac"><span class="num">20</span><span class="den">36</span></span> = &minus;<span class="frac"><span class="num">5</span><span class="den">9</span></span></div>
+          <div class="final-answer">&there4; <span class="frac"><span class="num">1</span><span class="den">&alpha;<sup>2</sup></span></span> + <span class="frac"><span class="num">1</span><span class="den">&beta;<sup>2</sup></span></span> = &minus;<span class="frac"><span class="num">5</span><span class="den">9</span></span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q8 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 8</span></div>
+      <div class="q-content">
+        <div class="q-title">If roots of (<em>b</em> &minus; <em>c</em>)<em>x</em><sup>2</sup> + (<em>c</em> &minus; <em>a</em>)<em>x</em> + (<em>a</em> &minus; <em>b</em>) = 0 are equal, prove that 2<em>b</em> = <em>a</em> + <em>c</em>.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Given:</span> <em>A</em> = (<em>b</em> &minus; <em>c</em>), &nbsp; <em>B</em> = (<em>c</em> &minus; <em>a</em>), &nbsp; <em>C</em> = (<em>a</em> &minus; <em>b</em>). For real and equal roots, Discriminant <strong><em>D</em> = <em>B</em><sup>2</sup> &minus; 4<em>AC</em> = 0</strong>.</div>
+          <div class="eq-row">(<em>c</em> &minus; <em>a</em>)<sup>2</sup> &minus; 4(<em>b</em> &minus; <em>c</em>)(<em>a</em> &minus; <em>b</em>) = 0</div>
+          <div class="eq-row">(<em>c</em><sup>2</sup> + <em>a</em><sup>2</sup> &minus; 2<em>ac</em>) &minus; 4(<em>ab</em> &minus; <em>b</em><sup>2</sup> &minus; <em>ac</em> + <em>bc</em>) = 0</div>
+          <div class="eq-row"><em>a</em><sup>2</sup> + <em>c</em><sup>2</sup> + 4<em>b</em><sup>2</sup> + 2<em>ac</em> &minus; 4<em>ab</em> &minus; 4<em>bc</em> = 0</div>
+          <div class="eq-row">(<em>a</em> + <em>c</em> &minus; 2<em>b</em>)<sup>2</sup> = 0 &rArr; <em>a</em> + <em>c</em> &minus; 2<em>b</em> = 0 &rArr; 2<em>b</em> = <em>a</em> + <em>c</em></div>
+          <div class="final-answer">&there4; 2<em>b</em> = <em>a</em> + <em>c</em> (Hence Proved)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q9 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 9</span></div>
+      <div class="q-content">
+        <div class="q-title">Prove that: <span class="sqrt">&radic;<span class="sqrt-body"><span class="frac"><span class="num">1 + cos&theta;</span><span class="den">1 &minus; cos&theta;</span></span></span></span> + <span class="sqrt">&radic;<span class="sqrt-body"><span class="frac"><span class="num">1 &minus; cos&theta;</span><span class="den">1 + cos&theta;</span></span></span></span> = 2 cosec&theta;</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Proof:</span> Taking L.H.S. and finding the L.C.M.:</div>
+          <div class="eq-row">L.H.S. = <span class="frac"><span class="num">(1 + cos&theta;) + (1 &minus; cos&theta;)</span><span class="den"><span class="sqrt">&radic;<span class="sqrt-body">(1 &minus; cos&theta;)(1 + cos&theta;)</span></span></span></span> = <span class="frac"><span class="num">2</span><span class="den"><span class="sqrt">&radic;<span class="sqrt-body">1 &minus; cos<sup>2</sup>&theta;</span></span></span></span></div>
+          <div class="eq-row">Since 1 &minus; cos<sup>2</sup>&theta; = sin<sup>2</sup>&theta;: &nbsp; = <span class="frac"><span class="num">2</span><span class="den"><span class="sqrt">&radic;<span class="sqrt-body">sin<sup>2</sup>&theta;</span></span></span></span> = <span class="frac"><span class="num">2</span><span class="den">sin&theta;</span></span> = 2 cosec&theta; = R.H.S.</div>
+          <div class="final-answer">&there4; L.H.S. = R.H.S. (Hence Proved)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q10 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 10</span></div>
+      <div class="q-content">
+        <div class="q-title">Solve graphically: 3<em>x</em> + <em>y</em> = 14 and <em>y</em> = 5.</div>
+        <div class="q-body-flex">
+          <div class="q-steps">
+            <div class="note">*Note: Equation digit was slightly cut in the photo; standard value 14 is taken.</div>
+            <div class="step"><span class="label">Table of Solutions for Eq. (i) 3<em>x</em> + <em>y</em> = 14 &rArr; <em>y</em> = 14 &minus; 3<em>x</em>:</span></div>
+            <table class="stat-table" style="width: 85%;">
+              <thead><tr><th><em>x</em></th><td>3</td><td>4</td><td>5</td></tr></thead>
+              <tbody><tr><th><em>y</em></th><td><strong>5</strong></td><td>2</td><td>&minus;1</td></tr></tbody>
+            </table>
+            <div class="step"><span class="label">Eq. (ii) <em>y</em> = 5:</span> Horizontal line parallel to <em>x</em>-axis passing through (0, 5) and (3, 5).</div>
+            <div class="step">Plotting both lines on the graph, they intersect at point <strong>(3, 5)</strong>.</div>
+            <div class="final-answer">&there4; <em>x</em> = 3, &nbsp; <em>y</em> = 5</div>
+          </div>
+          <figure class="q-diagram">
+            <svg width="165" height="150" viewBox="0 0 165 150">
+              <!-- Grid lines -->
+              <g stroke="#d4d4d4" stroke-width="0.6">
+                <line x1="25" y1="15" x2="25" y2="125"/><line x1="45" y1="15" x2="45" y2="125"/>
+                <line x1="65" y1="15" x2="65" y2="125"/><line x1="85" y1="15" x2="85" y2="125"/>
+                <line x1="105" y1="15" x2="105" y2="125"/><line x1="125" y1="15" x2="125" y2="125"/>
+                <line x1="145" y1="15" x2="145" y2="125"/>
+                <line x1="15" y1="25" x2="150" y2="25"/><line x1="15" y1="45" x2="150" y2="45"/>
+                <line x1="15" y1="65" x2="150" y2="65"/><line x1="15" y1="85" x2="150" y2="85"/>
+                <line x1="15" y1="105" x2="150" y2="105"/><line x1="15" y1="125" x2="150" y2="125"/>
+              </g>
+              <!-- Axes (origin at x=25, y=105) -->
+              <line x1="15" y1="105" x2="152" y2="105" stroke="#000" stroke-width="1.3"/>
+              <line x1="25" y1="130" x2="25" y2="10" stroke="#000" stroke-width="1.3"/>
+              <text x="153" y="108" font-size="9" font-weight="bold">X</text>
+              <text x="22" y="8" font-size="9" font-weight="bold">Y</text>
+              <text x="16" y="114" font-size="8">0</text>
+              <!-- y = 5 line (1 unit = 16px => y=5 is 105 - 80 = 25) -->
+              <line x1="18" y1="25" x2="145" y2="25" stroke="#000" stroke-width="1.6"/>
+              <text x="108" y="21" font-size="8" font-weight="bold">y = 5</text>
+              <!-- 3x + y = 14 => (3,5) = (25+60, 25)=(85,25); (4,2)=(105,73); (5,-1)=(125,121) -->
+              <line x1="78" y1="14" x2="128" y2="126" stroke="#000" stroke-width="1.6" stroke-dasharray="3,2"/>
+              <text x="104" y="95" font-size="7.5" font-weight="bold">3x+y=14</text>
+              <!-- Intersection dot (3,5) -->
+              <circle cx="85" cy="25" r="3.2" fill="#000"/>
+              <text x="54" y="40" font-size="8.5" font-weight="bold">P(3, 5)</text>
+              <line x1="85" y1="25" x2="85" y2="105" stroke="#000" stroke-width="0.7" stroke-dasharray="2,2"/>
+              <text x="82" y="114" font-size="8">3</text>
+              <text x="16" y="28" font-size="8">5</text>
+            </svg>
+            <figcaption>Fig. 10: Graph Intersection</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q11 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 11</span></div>
+      <div class="q-content">
+        <div class="q-title">The perimeter of sector <em>OAB</em> is 15.6 cm. If radius is 5.6 cm, find the length of the arc.</div>
+        <div class="q-body-flex">
+          <div class="q-steps">
+            <div class="step"><span class="label">Given:</span> Perimeter of sector <em>OAB</em> = 15.6 cm, &nbsp; Radius (<em>r</em>) = 5.6 cm.</div>
+            <div class="step"><span class="label">Formula Used:</span> <span class="formula-box">Perimeter of Sector = 2<em>r</em> + <em>l</em></span></div>
+            <div class="eq-row">15.6 = 2(5.6) + <em>l</em></div>
+            <div class="eq-row">15.6 = 11.2 + <em>l</em> &rArr; <em>l</em> = 15.6 &minus; 11.2 = 4.4 cm</div>
+            <div class="final-answer">&there4; Length of arc (<em>l</em>) = 4.4 cm</div>
+          </div>
+          <figure class="q-diagram">
+            <svg width="120" height="95" viewBox="0 0 120 95">
+              <path d="M 60 80 L 20 35 A 60 60 0 0 1 100 35 Z" fill="#f4f4f4" stroke="#000" stroke-width="1.5"/>
+              <text x="56" y="91" font-size="10" font-weight="bold">O</text>
+              <text x="10" y="34" font-size="10" font-weight="bold">A</text>
+              <text x="102" y="34" font-size="10" font-weight="bold">B</text>
+              <text x="16" y="64" font-size="8">5.6 cm</text>
+              <text x="82" y="64" font-size="8">5.6 cm</text>
+              <text x="48" y="16" font-size="8.5" font-weight="bold">arc (l)</text>
+            </svg>
+            <figcaption>Fig. 11: Sector OAB</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q12 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 12</span></div>
+      <div class="q-content">
+        <div class="q-title">In &triangle;<em>ABC</em>, <em>DE</em> &parallel; <em>AC</em> and <em>DF</em> &parallel; <em>AE</em>. Prove that <span class="frac"><span class="num"><em>BF</em></span><span class="den"><em>FE</em></span></span> = <span class="frac"><span class="num"><em>BE</em></span><span class="den"><em>EC</em></span></span>.</div>
+        <div class="q-body-flex">
+          <div class="q-steps">
+            <div class="step"><span class="label">Given:</span> <em>DE</em> &parallel; <em>AC</em> and <em>DF</em> &parallel; <em>AE</em>.</div>
+            <div class="step"><span class="label">To Prove:</span> <span class="frac"><span class="num"><em>BF</em></span><span class="den"><em>FE</em></span></span> = <span class="frac"><span class="num"><em>BE</em></span><span class="den"><em>EC</em></span></span></div>
+            <div class="step"><span class="label">Proof:</span> Applying <strong>Basic Proportionality Theorem (Thales Theorem)</strong>:</div>
+            <div class="eq-row">1. In &triangle;<em>ABC</em>, since <em>DE</em> &parallel; <em>AC</em>: &nbsp; <span class="frac"><span class="num"><em>BD</em></span><span class="den"><em>DA</em></span></span> = <span class="frac"><span class="num"><em>BE</em></span><span class="den"><em>EC</em></span></span> &nbsp;&nbsp;&hellip; (i)</div>
+            <div class="eq-row">2. In &triangle;<em>ABE</em>, since <em>DF</em> &parallel; <em>AE</em>: &nbsp; <span class="frac"><span class="num"><em>BD</em></span><span class="den"><em>DA</em></span></span> = <span class="frac"><span class="num"><em>BF</em></span><span class="den"><em>FE</em></span></span> &nbsp;&nbsp;&hellip; (ii)</div>
+            <div class="eq-row">From equations (i) and (ii), L.H.S. are equal, so R.H.S. must be equal:</div>
+            <div class="final-answer">&there4; <span class="frac"><span class="num"><em>BF</em></span><span class="den"><em>FE</em></span></span> = <span class="frac"><span class="num"><em>BE</em></span><span class="den"><em>EC</em></span></span> (Hence Proved)</div>
+          </div>
+          <figure class="q-diagram">
+            <svg width="160" height="105" viewBox="0 0 160 105">
+              <!-- Triangle ABC -->
+              <polygon points="45,15 15,88 145,88" fill="none" stroke="#000" stroke-width="1.5"/>
+              <!-- AE -->
+              <line x1="45" y1="15" x2="82" y2="88" stroke="#000" stroke-width="1.2"/>
+              <!-- DE || AC -->
+              <line x1="30" y1="52" x2="82" y2="88" stroke="#000" stroke-width="1.2"/>
+              <!-- DF || AE -->
+              <line x1="30" y1="52" x2="48" y2="88" stroke="#000" stroke-width="1.2"/>
+              <text x="41" y="12" font-size="10" font-weight="bold">A</text>
+              <text x="5" y="96" font-size="10" font-weight="bold">B</text>
+              <text x="145" y="96" font-size="10" font-weight="bold">C</text>
+              <text x="18" y="53" font-size="10" font-weight="bold">D</text>
+              <text x="45" y="100" font-size="10" font-weight="bold">F</text>
+              <text x="79" y="100" font-size="10" font-weight="bold">E</text>
+            </svg>
+            <figcaption>Fig. 12: &triangle;ABC with BPT</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q13 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 13</span></div>
+      <div class="q-content">
+        <div class="q-title">Evaluate: 2(cos<sup>4</sup>60&deg; + sin<sup>4</sup>30&deg;) &minus; (tan<sup>2</sup>60&deg; + cot<sup>2</sup>45&deg;) + 3 sec<sup>2</sup>30&deg;</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Values Used:</span> cos 60&deg; = 1/2, &nbsp; sin 30&deg; = 1/2, &nbsp; tan 60&deg; = &radic;3, &nbsp; cot 45&deg; = 1, &nbsp; sec 30&deg; = 2/&radic;3.</div>
+          <div class="eq-row">= 2[ (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)<sup>4</sup> + (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)<sup>4</sup> ] &minus; [ (&radic;3)<sup>2</sup> + 1<sup>2</sup> ] + 3(<span class="frac"><span class="num">2</span><span class="den">&radic;3</span></span>)<sup>2</sup></div>
+          <div class="eq-row">= 2( <span class="frac"><span class="num">1</span><span class="den">16</span></span> + <span class="frac"><span class="num">1</span><span class="den">16</span></span> ) &minus; (3 + 1) + 3(<span class="frac"><span class="num">4</span><span class="den">3</span></span>) = 2(<span class="frac"><span class="num">1</span><span class="den">8</span></span>) &minus; 4 + 4 = <span class="frac"><span class="num">1</span><span class="den">4</span></span></div>
+          <div class="final-answer">&there4; Value = <span class="frac"><span class="num">1</span><span class="den">4</span></span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q14 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 14</span></div>
+      <div class="q-content">
+        <div class="q-title">In an AP, 15th term exceeds 8th term by 21 and sum of first 10 terms is 55. Find the AP.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Given:</span> <em>a</em><sub>15</sub> &minus; <em>a</em><sub>8</sub> = 21 &rArr; (<em>a</em> + 14<em>d</em>) &minus; (<em>a</em> + 7<em>d</em>) = 21 &rArr; 7<em>d</em> = 21 &rArr; <strong><em>d</em> = 3</strong></div>
+          <div class="eq-row">Also, <em>S</em><sub>10</sub> = 55 &rArr; <span class="frac"><span class="num">10</span><span class="den">2</span></span>[2<em>a</em> + (10 &minus; 1)<em>d</em>] = 55 &rArr; 5[2<em>a</em> + 9(3)] = 55</div>
+          <div class="eq-row">2<em>a</em> + 27 = 11 &rArr; 2<em>a</em> = 11 &minus; 27 = &minus;16 &rArr; <strong><em>a</em> = &minus;8</strong></div>
+          <div class="eq-row">Terms of AP: <em>a</em> = &minus;8, &nbsp; <em>a</em> + <em>d</em> = &minus;5, &nbsp; <em>a</em> + 2<em>d</em> = &minus;2, &nbsp; <em>a</em> + 3<em>d</em> = 1, &hellip;</div>
+          <div class="final-answer">&there4; AP is &minus;8, &minus;5, &minus;2, 1, &hellip;</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q15 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 15</span></div>
+      <div class="q-content">
+        <div class="q-title">In parallelogram <em>ABCD</em>, <em>M</em> is midpoint of <em>CD</em>. Line <em>BM</em> intersects <em>AC</em> at <em>L</em> and <em>AD</em> produced at <em>E</em>. Prove <em>EL</em> = 2<em>BL</em>.</div>
+        <div class="q-body-flex">
+          <div class="q-steps">
+            <div class="step"><span class="label">Proof:</span></div>
+            <div class="eq-row"><strong>Step 1:</strong> In &triangle;<em>BMC</em> and &triangle;<em>EMD</em>:</div>
+            <div class="eq-row">&bull; &angle;<em>MBC</em> = &angle;<em>MED</em> (alternate angles, <em>BC</em> &parallel; <em>AE</em>)</div>
+            <div class="eq-row">&bull; &angle;<em>BMC</em> = &angle;<em>EMD</em> (vertically opposite angles)</div>
+            <div class="eq-row">&bull; <em>CM</em> = <em>MD</em> (given, <em>M</em> is midpoint of <em>CD</em>)</div>
+            <div class="eq-row">&there4; &triangle;<em>BMC</em> &cong; &triangle;<em>EMD</em> (by ASA congruence) &rArr; <strong><em>BC</em> = <em>DE</em></strong> (CPCT)</div>
+            <div class="eq-row">Since <em>AD</em> = <em>BC</em> (opposite sides of parallelogram), <strong><em>AE</em> = <em>AD</em> + <em>DE</em> = <em>BC</em> + <em>BC</em> = 2<em>BC</em></strong>.</div>
+            <div class="eq-row"><strong>Step 2:</strong> In &triangle;<em>AEL</em> and &triangle;<em>CBL</em>: &angle;<em>EAL</em> = &angle;<em>BCL</em> (alt. angles) and &angle;<em>ALE</em> = &angle;<em>CLB</em> (vert. opp.).</div>
+            <div class="eq-row">&there4; &triangle;<em>AEL</em> &sim; &triangle;<em>CBL</em> (AA similarity) &rArr; <span class="frac"><span class="num"><em>EL</em></span><span class="den"><em>BL</em></span></span> = <span class="frac"><span class="num"><em>AE</em></span><span class="den"><em>BC</em></span></span> = <span class="frac"><span class="num">2<em>BC</em></span><span class="den"><em>BC</em></span></span> = 2</div>
+            <div class="final-answer">&there4; <em>EL</em> = 2<em>BL</em> (Hence Proved)</div>
+          </div>
+          <figure class="q-diagram">
+            <svg width="155" height="115" viewBox="0 0 155 115">
+              <!-- Parallelogram ABCD -->
+              <polygon points="35,20 115,20 95,62 15,62" fill="none" stroke="#000" stroke-width="1.3"/>
+              <!-- AD produced to E -->
+              <line x1="15" y1="62" x2="15" y2="100" stroke="#000" stroke-width="1.2" stroke-dasharray="3,2"/>
+              <line x1="35" y1="20" x2="15" y2="62" stroke="#000" stroke-width="1.3"/>
+              <line x1="15" y1="62" x2="-5" y2="102" stroke="none"/>
+              <!-- Diagonal AC -->
+              <line x1="35" y1="20" x2="95" y2="62" stroke="#000" stroke-width="1.1"/>
+              <!-- Proper AE line -->
+              <line x1="115" y1="20" x2="72" y2="95" stroke="#000" stroke-width="1.3"/>
+              <line x1="15" y1="62" x2="72" y2="95" stroke="#000" stroke-width="1.2" stroke-dasharray="3,2"/>
+              <text x="30" y="16" font-size="9" font-weight="bold">A</text>
+              <text x="117" y="18" font-size="9" font-weight="bold">B</text>
+              <text x="97" y="66" font-size="9" font-weight="bold">C</text>
+              <text x="5" y="64" font-size="9" font-weight="bold">D</text>
+              <text x="53" y="66" font-size="8.5" font-weight="bold">M</text>
+              <text x="72" y="106" font-size="9" font-weight="bold">E</text>
+              <text x="80" y="47" font-size="8.5" font-weight="bold">L</text>
+            </svg>
+            <figcaption>Fig. 15: Parallelogram ABCD</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q16 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 16</span></div>
+      <div class="q-content">
+        <div class="q-title">Radius of circle is 5 cm and distance <em>OT</em> = 13 cm. Find length of tangent <em>PT</em>.</div>
+        <div class="q-body-flex">
+          <div class="q-steps">
+            <div class="step"><span class="label">Given:</span> Radius <em>OP</em> = 5 cm, &nbsp; <em>OT</em> = 13 cm.</div>
+            <div class="step">Since tangent is perpendicular to radius at point of contact, <strong>&angle;<em>OPT</em> = 90&deg;</strong>.</div>
+            <div class="step"><span class="label">By Pythagoras Theorem in right &triangle;<em>OPT</em>:</span></div>
+            <div class="eq-row"><em>OT</em><sup>2</sup> = <em>OP</em><sup>2</sup> + <em>PT</em><sup>2</sup> &rArr; 13<sup>2</sup> = 5<sup>2</sup> + <em>PT</em><sup>2</sup></div>
+            <div class="eq-row"><em>PT</em><sup>2</sup> = 169 &minus; 25 = 144 &rArr; <em>PT</em> = <span class="sqrt">&radic;<span class="sqrt-body">144</span></span> = 12 cm</div>
+            <div class="final-answer">&there4; <em>PT</em> = 12 cm</div>
+          </div>
+          <figure class="q-diagram">
+            <svg width="145" height="90" viewBox="0 0 145 90">
+              <circle cx="42" cy="48" r="28" fill="none" stroke="#000" stroke-width="1.4"/>
+              <line x1="42" y1="48" x2="128" y2="48" stroke="#000" stroke-width="1.2"/>
+              <line x1="42" y1="48" x2="49" y2="21" stroke="#000" stroke-width="1.2"/>
+              <line x1="49" y1="21" x2="128" y2="48" stroke="#000" stroke-width="1.5"/>
+              <text x="33" y="52" font-size="9" font-weight="bold">O</text>
+              <text x="46" y="16" font-size="9" font-weight="bold">P</text>
+              <text x="131" y="51" font-size="9" font-weight="bold">T</text>
+              <text x="72" y="60" font-size="8">13 cm</text>
+              <text x="20" y="34" font-size="8">5 cm</text>
+              <text x="86" y="29" font-size="8" font-weight="bold">PT = ?</text>
+            </svg>
+            <figcaption>Fig. 16: Tangent PT</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q17 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 17</span></div>
+      <div class="q-content">
+        <div class="q-title">A bag contains 12 balls out of which <em>x</em> are white. (i) Find P(white). (ii) If 6 more white balls are put in, probability doubles. Find <em>x</em>.</div>
+        <div class="q-steps">
+          <div class="eq-row"><strong>(i)</strong> Total balls = 12, &nbsp; White balls = <em>x</em> &rArr; <strong><em>P</em>(white) = <span class="frac"><span class="num"><em>x</em></span><span class="den">12</span></span></strong></div>
+          <div class="eq-row"><strong>(ii)</strong> After adding 6 white balls: &nbsp; New total = 12 + 6 = 18, &nbsp; New white = <em>x</em> + 6.</div>
+          <div class="eq-row">New probability = 2 &times; Original probability &rArr; <span class="frac"><span class="num"><em>x</em> + 6</span><span class="den">18</span></span> = 2 &times; <span class="frac"><span class="num"><em>x</em></span><span class="den">12</span></span> = <span class="frac"><span class="num"><em>x</em></span><span class="den">6</span></span></div>
+          <div class="eq-row">Cross multiplying: <em>x</em> + 6 = 3<em>x</em> &rArr; 2<em>x</em> = 6 &rArr; <strong><em>x</em> = 3</strong></div>
+          <div class="final-answer">&there4; (i) <em>P</em>(white) = <span class="frac"><span class="num"><em>x</em></span><span class="den">12</span></span>, &nbsp; (ii) <em>x</em> = 3</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q18 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 18</span></div>
+      <div class="q-content">
+        <div class="q-title">Shadow of a vertical tower increases by 10 m when sun's altitude changes from 45&deg; to 30&deg;. Find the height of the tower.</div>
+        <div class="q-body-flex">
+          <div class="q-steps">
+            <div class="step"><span class="label">Let:</span> Height of tower <em>AB</em> = <em>h</em> m, initial shadow <em>BC</em> = <em>x</em> m, <em>CD</em> = 10 m.</div>
+            <div class="eq-row">In &triangle;<em>ABC</em>: &nbsp; tan 45&deg; = <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>x</em></span></span> &rArr; 1 = <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>x</em></span></span> &rArr; <strong><em>x</em> = <em>h</em></strong></div>
+            <div class="eq-row">In &triangle;<em>ABD</em>: &nbsp; tan 30&deg; = <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>x</em> + 10</span></span> &rArr; <span class="frac"><span class="num">1</span><span class="den">&radic;3</span></span> = <span class="frac"><span class="num"><em>h</em></span><span class="den"><em>h</em> + 10</span></span></div>
+            <div class="eq-row"><em>h</em>&radic;3 = <em>h</em> + 10 &rArr; <em>h</em>(&radic;3 &minus; 1) = 10 &rArr; <em>h</em> = <span class="frac"><span class="num">10</span><span class="den">&radic;3 &minus; 1</span></span> &times; <span class="frac"><span class="num">&radic;3 + 1</span><span class="den">&radic;3 + 1</span></span> = <span class="frac"><span class="num">10(&radic;3 + 1)</span><span class="den">2</span></span> = 5(&radic;3 + 1) m</div>
+            <div class="final-answer">&there4; Height <em>h</em> = 5(&radic;3 + 1) m &approx; 13.66 m</div>
+          </div>
+          <figure class="q-diagram">
+            <svg width="165" height="95" viewBox="0 0 165 95">
+              <!-- Ground -->
+              <line x1="15" y1="80" x2="150" y2="80" stroke="#000" stroke-width="1.4"/>
+              <!-- Tower AB -->
+              <line x1="140" y1="80" x2="140" y2="18" stroke="#000" stroke-width="2"/>
+              <!-- Angles -->
+              <line x1="140" y1="18" x2="80" y2="80" stroke="#000" stroke-width="1.1"/>
+              <line x1="140" y1="18" x2="22" y2="80" stroke="#000" stroke-width="1.1"/>
+              <text x="142" y="18" font-size="9" font-weight="bold">A</text>
+              <text x="139" y="92" font-size="9" font-weight="bold">B</text>
+              <text x="77" y="92" font-size="9" font-weight="bold">C</text>
+              <text x="18" y="92" font-size="9" font-weight="bold">D</text>
+              <text x="145" y="52" font-size="9" font-weight="bold">h</text>
+              <text x="108" y="91" font-size="8">x</text>
+              <text x="41" y="91" font-size="8">10 m</text>
+              <text x="87" y="75" font-size="8" font-weight="bold">45&deg;</text>
+              <text x="39" y="75" font-size="8" font-weight="bold">30&deg;</text>
+            </svg>
+            <figcaption>Fig. 18: Tower Shadow</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q19 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 19</span></div>
+      <div class="q-content">
+        <div class="q-title">If <em>p</em> = sin&theta; + cos&theta; and <em>q</em> = sec&theta; + cosec&theta;, prove that <em>q</em>(<em>p</em><sup>2</sup> &minus; 1) = 2<em>p</em>.</div>
+        <div class="q-steps">
+          <div class="step"><span class="label">Proof:</span> Squaring <em>p</em>: &nbsp; <em>p</em><sup>2</sup> = (sin&theta; + cos&theta;)<sup>2</sup> = sin<sup>2</sup>&theta; + cos<sup>2</sup>&theta; + 2sin&theta;cos&theta; = 1 + 2sin&theta;cos&theta;</div>
+          <div class="eq-row">&rArr; <strong><em>p</em><sup>2</sup> &minus; 1 = 2sin&theta;cos&theta;</strong></div>
+          <div class="eq-row">Now, L.H.S. = <em>q</em>(<em>p</em><sup>2</sup> &minus; 1) = (<span class="frac"><span class="num">1</span><span class="den">cos&theta;</span></span> + <span class="frac"><span class="num">1</span><span class="den">sin&theta;</span></span>)(2sin&theta;cos&theta;) = (<span class="frac"><span class="num">sin&theta; + cos&theta;</span><span class="den">sin&theta;cos&theta;</span></span>)(2sin&theta;cos&theta;)</div>
+          <div class="eq-row">= 2(sin&theta; + cos&theta;) = 2<em>p</em> = R.H.S.</div>
+          <div class="final-answer">&there4; <em>q</em>(<em>p</em><sup>2</sup> &minus; 1) = 2<em>p</em> (Hence Proved)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q20 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 20</span></div>
+      <div class="q-content">
+        <div class="q-title"><em>A</em> takes 6 days less than <em>B</em> to finish a work. Together they finish in 4 days. Find time taken by each.</div>
+        <div class="q-steps">
+          <div class="note">*Note: Assumed standard NCERT value (6 days less).</div>
+          <div class="step"><span class="label">Let:</span> <em>B</em> takes <em>x</em> days, then <em>A</em> takes (<em>x</em> &minus; 6) days.</div>
+          <div class="eq-row">1 day's combined work: &nbsp; <span class="frac"><span class="num">1</span><span class="den"><em>x</em></span></span> + <span class="frac"><span class="num">1</span><span class="den"><em>x</em> &minus; 6</span></span> = <span class="frac"><span class="num">1</span><span class="den">4</span></span> &rArr; <span class="frac"><span class="num">2<em>x</em> &minus; 6</span><span class="den"><em>x</em><sup>2</sup> &minus; 6<em>x</em></span></span> = <span class="frac"><span class="num">1</span><span class="den">4</span></span></div>
+          <div class="eq-row"><em>x</em><sup>2</sup> &minus; 6<em>x</em> = 8<em>x</em> &minus; 24 &rArr; <em>x</em><sup>2</sup> &minus; 14<em>x</em> + 24 = 0 &rArr; (<em>x</em> &minus; 12)(<em>x</em> &minus; 2) = 0</div>
+          <div class="eq-row"><em>x</em> = 2 is rejected (since <em>x</em> &minus; 6 = &minus;4 is negative). Thus, <strong><em>x</em> = 12</strong>.</div>
+          <div class="final-answer">&there4; B = 12 days, &nbsp; A = 6 days</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q21 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 21</span></div>
+      <div class="q-content">
+        <div class="q-title">Tangents <em>TP</em> and <em>TQ</em> are drawn to a circle with centre <em>O</em> from an external point <em>T</em>. Prove &angle;<em>PTQ</em> = 2&angle;<em>OPQ</em>.</div>
+        <div class="q-body-flex">
+          <div class="q-steps">
+            <div class="step"><span class="label">Proof:</span> Let <strong>&angle;<em>PTQ</em> = &theta;</strong>. Since tangents from external point are equal, <strong><em>TP</em> = <em>TQ</em></strong>.</div>
+            <div class="eq-row">Thus, &triangle;<em>TPQ</em> is isosceles: &nbsp; &angle;<em>TPQ</em> = &angle;<em>TQP</em> = <span class="frac"><span class="num">180&deg; &minus; &theta;</span><span class="den">2</span></span> = <strong>90&deg; &minus; <span class="frac"><span class="num">&theta;</span><span class="den">2</span></span></strong></div>
+            <div class="eq-row">Since radius <em>OP</em> &perp; tangent <em>TP</em>, &nbsp; &angle;<em>OPT</em> = 90&deg;.</div>
+            <div class="eq-row">&there4; &angle;<em>OPQ</em> = &angle;<em>OPT</em> &minus; &angle;<em>TPQ</em> = 90&deg; &minus; (90&deg; &minus; <span class="frac"><span class="num">&theta;</span><span class="den">2</span></span>) = <span class="frac"><span class="num">&theta;</span><span class="den">2</span></span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span>&angle;<em>PTQ</em></div>
+            <div class="final-answer">&there4; &angle;<em>PTQ</em> = 2&angle;<em>OPQ</em> (Hence Proved)</div>
+          </div>
+          <figure class="q-diagram">
+            <svg width="145" height="96" viewBox="0 0 145 96">
+              <circle cx="95" cy="48" r="28" fill="none" stroke="#000" stroke-width="1.4"/>
+              <line x1="18" y1="48" x2="80" y2="23" stroke="#000" stroke-width="1.4"/>
+              <line x1="18" y1="48" x2="80" y2="73" stroke="#000" stroke-width="1.4"/>
+              <line x1="80" y1="23" x2="80" y2="73" stroke="#000" stroke-width="1.1"/>
+              <line x1="95" y1="48" x2="80" y2="23" stroke="#000" stroke-width="1.1"/>
+              <text x="8" y="51" font-size="9" font-weight="bold">T</text>
+              <text x="77" y="18" font-size="9" font-weight="bold">P</text>
+              <text x="77" y="85" font-size="9" font-weight="bold">Q</text>
+              <text x="98" y="51" font-size="9" font-weight="bold">O</text>
+            </svg>
+            <figcaption>Fig. 21: Tangents TP &amp; TQ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== Q22 ==================== -->
+    <div class="q-block">
+      <div class="q-margin"><span class="ans-badge">Ans 22</span></div>
+      <div class="q-content">
+        <div class="q-title">Find the coordinates of points of trisection of the line segment joining <em>A</em>(4, 3) and <em>B</em>(6, 5).</div>
+        <div class="q-body-flex">
+          <div class="q-steps">
+            <div class="step"><span class="label">Formula Used:</span> Section Formula: &nbsp; ( <span class="frac"><span class="num"><em>m</em><sub>1</sub><em>x</em><sub>2</sub> + <em>m</em><sub>2</sub><em>x</em><sub>1</sub></span><span class="den"><em>m</em><sub>1</sub> + <em>m</em><sub>2</sub></span></span> , <span class="frac"><span class="num"><em>m</em><sub>1</sub><em>y</em><sub>2</sub> + <em>m</em><sub>2</sub><em>y</em><sub>1</sub></span><span class="den"><em>m</em><sub>1</sub> + <em>m</em><sub>2</sub></span></span> )</div>
+            <div class="eq-row"><strong>Point <em>P</em> (divides <em>AB</em> in ratio 1 : 2):</strong> &nbsp; <em>x</em> = <span class="frac"><span class="num">1(6) + 2(4)</span><span class="den">1 + 2</span></span> = <span class="frac"><span class="num">14</span><span class="den">3</span></span>, &nbsp; <em>y</em> = <span class="frac"><span class="num">1(5) + 2(3)</span><span class="den">1 + 2</span></span> = <span class="frac"><span class="num">11</span><span class="den">3</span></span></div>
+            <div class="eq-row"><strong>Point <em>Q</em> (divides <em>AB</em> in ratio 2 : 1):</strong> &nbsp; <em>x</em> = <span class="frac"><span class="num">2(6) + 1(4)</span><span class="den">2 + 1</span></span> = <span class="frac"><span class="num">16</span><span class="den">3</span></span>, &nbsp; <em>y</em> = <span class="frac"><span class="num">2(5) + 1(3)</span><span class="den">2 + 1</span></span> = <span class="frac"><span class="num">13</span><span class="den">3</span></span></div>
+            <div class="final-answer">&there4; <em>P</em>(<span class="frac"><span class="num">14</span><span class="den">3</span></span>, <span class="frac"><span class="num">11</span><span class="den">3</span></span>) &nbsp;and&nbsp; <em>Q</em>(<span class="frac"><span class="num">16</span><span class="den">3</span></span>, <span class="frac"><span class="num">13</span><span class="den">3</span></span>)</div>
+          </div>
+          <figure class="q-diagram">
+            <svg width="160" height="58" viewBox="0 0 160 58">
+              <line x1="18" y1="28" x2="142" y2="28" stroke="#000" stroke-width="1.6"/>
+              <circle cx="18" cy="28" r="3" fill="#000"/>
+              <circle cx="59" cy="28" r="3" fill="#000"/>
+              <circle cx="101" cy="28" r="3" fill="#000"/>
+              <circle cx="142" cy="28" r="3" fill="#000"/>
+              <text x="5" y="18" font-size="8.5" font-weight="bold">A(4,3)</text>
+              <text x="54" y="18" font-size="8.5" font-weight="bold">P</text>
+              <text x="96" y="18" font-size="8.5" font-weight="bold">Q</text>
+              <text x="128" y="18" font-size="8.5" font-weight="bold">B(6,5)</text>
+              <text x="34" y="42" font-size="8">1</text>
+              <text x="77" y="42" font-size="8">1</text>
+              <text x="119" y="42" font-size="8">1</text>
+            </svg>
+            <figcaption>Fig. 22: Trisection of AB</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /sheet-container -->
+
+</body>
+</html>
